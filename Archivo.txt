@@ -1,4 +1,5 @@
 public class ejemplo{
-	string dato = "":
+	string dato = "";
+	string dato2 = "";
 
 }
